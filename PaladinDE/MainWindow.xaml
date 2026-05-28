@@ -1,0 +1,21 @@
+﻿<Window x:Class="PaladinDE.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PaladinDE"
+        mc:Ignorable="d"
+ 
+        Title="Авторизация" Height="450" Width="800" Icon="/Icon.png" FontFamily="Times New Roman" 
+        >
+    <Grid>
+        <StackPanel>
+            <Image HorizontalAlignment="Center" Height="100"  VerticalAlignment="Top" Width="100" Source="/Icon.png"/>
+
+            <TextBox x:Name="LoginUserTextBox" HorizontalAlignment="Center"  TextWrapping="Wrap" Text="94d5ous@gmail.com" VerticalAlignment="Top" Width="120"/>
+            <PasswordBox x:Name="PasswordUserPasswordBox" HorizontalAlignment="Center"  VerticalAlignment="Top" Width="120" Password="uzWC67"/>
+            <Button x:Name="AutorizationButton" Content="Авторизироваться" HorizontalAlignment="Center"  VerticalAlignment="Top" Click="AutorizationButton_Click"/>
+            <Button x:Name="GuestButton" Content="Зайти как гость" HorizontalAlignment="Center"  VerticalAlignment="Top" Click="GuestButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
